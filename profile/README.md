@@ -1,24 +1,27 @@
-# Storm Cellar Security
+# Via-Protege
 
-**A safe place when things get stormy.**
+**We Are The Path.**
 
-Calm, plain-spoken cybersecurity for homes, families, small businesses and developers in the Tri-Cities, Washington, and beyond.
+Local-first home protection and defensive security for families, small businesses, and developers.
 
-A storm cellar is built before the storm, and it's there when you need it. We think online safety should work the same way, for everyone.
+A storm cellar is built before the storm. Via-Protege works the same way — calm, plain-spoken, and already there when you need it.
 
 ## What we do
-- **Security checkups** for homes and small businesses
-- **Incident response** when something goes wrong
-- **Secure development** for AI, apps and websites
-- **Security education** in plain language
+- Security checkups for homes and small businesses
+- Incident response when something goes wrong
+- Secure development for AI, apps, and websites
+- Security education in plain language
 
 ## What we're building
-**D.O.R.O.T.H.Y.** (Defensive Operations of Risk Ordinance with Threat Hunting for You) is our AI security guide, now in development.
+Dorothy is our local-first AI guardian (in development). She defends, teaches, and never gatekeeps knowledge. All processing stays on your hardware.
 
 ## What we stand for
-- **Defend, never attack.** We only assess systems with the owner's written permission.
-- **You own everything.** Your data, your passwords, your keys.
-- **We teach, not just protect.** You should leave more capable than you came.
-- **Truth over ego.** If we don't know, we say so.
+1. **Defend, Never Attack** — We protect fiercely, but we never initiate harm.
+2. **Power Belongs to the People** — We exist to serve, support, and empower our clients.
+3. **Radical Openness** — We communicate clearly, honestly, and without hidden agendas.
+4. **We Teach, Not Just Protect** — We share knowledge freely and build confidence, not dependency. Knowledge is never gatekept.
+5. **Truth Over Ego** — We choose facts over feelings and integrity over image.
+6. **Forward Thinking** — We design for tomorrow, anticipate change, and adapt with care.
+7. **Sovereignty by Design** — Power and final authority stay with the client. Always.
 
-*Formerly Via Protego.*
+Formerly Via Protego.
